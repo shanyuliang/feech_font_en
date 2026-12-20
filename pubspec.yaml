@@ -1,0 +1,101 @@
+name: feech_font_en
+version: 1.0.0
+description: "Flutter Experience Emma Can Help - Font - EN"
+homepage: "https://github.com/shanyuliang/feech_font_en"
+repository: "https://github.com/shanyuliang/feech_font_en"
+issue_tracker: "https://github.com/shanyuliang/feech_font_en/issues"
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+environment:
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.8"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: Aniron
+      fonts:
+        - asset: assets/fonts/Aniron-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Aniron-Bold.ttf
+          weight: 700
+    - family: BebasNeue
+      fonts:
+        - asset: assets/fonts/BebasNeue-Regular.ttf
+    - family: ChronoType
+      fonts:
+        - asset: assets/fonts/ChronoType.ttf
+    - family: CinzelDecorative
+      fonts:
+        - asset: assets/fonts/CinzelDecorative-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/CinzelDecorative-Bold.ttf
+          weight: 700
+    - family: Creepster
+      fonts:
+        - asset: assets/fonts/Creepster.ttf
+    - family: GabrWFF
+      fonts:
+        - asset: assets/fonts/GabrWFF.ttf
+    - family: HarryP
+      fonts:
+        - asset: assets/fonts/HarryP.ttf
+    - family: InstrumentSerif
+      fonts:
+        - asset: assets/fonts/InstrumentSerif-Regular.ttf
+        - asset: assets/fonts/InstrumentSerif-Italic.ttf
+          style: italic
+    - family: MountainsOfChristmas
+      fonts:
+        - asset: assets/fonts/MountainsOfChristmas-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/MountainsOfChristmas-Bold.ttf
+          weight: 700
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald-VariableFont_wght.ttf
+    - family: PatrickHand
+      fonts:
+        - asset: assets/fonts/PatrickHand-Regular.ttf
+    - family: PixelifySans
+      fonts:
+        - asset: assets/fonts/PixelifySans-Variable.ttf
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Variable.ttf
+        - asset: assets/fonts/PlayfairDisplay-VariableItalic.ttf
+          style: italic
+    - family: RacingSansOne
+      fonts:
+        - asset: assets/fonts/RacingSansOne-Regular.ttf
+    - family: Ringbearer
+      fonts:
+        - asset: assets/fonts/Ringbearer.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Variable.ttf
+        - asset: assets/fonts/Roboto-VariableItalic.ttf
+          style: italic
+    - family: RobotoCondensed
+      fonts:
+        - asset: assets/fonts/RobotoCondensed-Variable.ttf
+        - asset: assets/fonts/RobotoCondensed-VariableItalic.ttf
+          style: italic
+    - family: RobotoMono
+      fonts:
+        - asset: assets/fonts/RobotoMono-Variable.ttf
+        - asset: assets/fonts/RobotoMono-VariableItalic.ttf
+          style: italic
+    - family: SourceSans3
+      fonts:
+        - asset: assets/fonts/SourceSans3-VariableFont_wght.ttf
+        - asset: assets/fonts/SourceSans3-Italic-VariableFont_wght.ttf
+          style: italic
