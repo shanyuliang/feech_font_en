@@ -12,6 +12,20 @@ Use `dart pub publish` to publish new packages. Before that, make sure you have 
 dart run build_runner build
 ```
 
+## Example usage
+
+The font is registered by the package and can be used with the `Aniron`, `BebasNeue`, `ChronoType`, `CinzelDecorative`, `Creepster`, `GabrWFF`, `HarryP`, `InstrumentSerif`, `MountainsOfChristmas`, `Oswald`, `PatrickHand`, `PixelifySans`, `PlayfairDisplay`, `RacingSansOne`, `Ringbearer`, `Roboto`, `RobotoCondensed`, `RobotoMono` and `SourceSans3` family:
+
+```dart
+Text(
+  'Hello, World!',
+  style: const TextStyle(
+    fontFamily: 'RacingSansOne',
+    package: 'feech_font_en',
+  ),
+)
+```
+
 ## Additional information
 
 Contact me via shanyuliang@gmail.com
