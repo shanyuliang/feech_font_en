@@ -62,11 +62,6 @@ flutter:
     - family: NotoSans
       fonts:
         - asset: assets/fonts/NotoSans-VariableFont.ttf
-        - asset: assets/fonts/NotoSans-Italic-VariableFont.ttf
-          style: italic
-    - family: NotoSansMono
-      fonts:
-        - asset: assets/fonts/NotoSansMono-VariableFont.ttf
     - family: Oswald
       fonts:
         - asset: assets/fonts/Oswald-VariableFont_wght.ttf
@@ -107,3 +102,6 @@ flutter:
         - asset: assets/fonts/SourceSans3-VariableFont_wght.ttf
         - asset: assets/fonts/SourceSans3-Italic-VariableFont_wght.ttf
           style: italic
+    - family: TimesTelex
+      fonts:
+        - asset: assets/fonts/TH-Times_telex.ttf

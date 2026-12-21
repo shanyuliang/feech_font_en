@@ -14,7 +14,7 @@ dart run build_runner build
 
 ## Example usage
 
-The font is registered by the package and can be used with the `Aniron`, `BebasNeue`, `ChronoType`, `CinzelDecorative`, `Creepster`, `GabrWFF`, `HarryP`, `InstrumentSerif`, `MountainsOfChristmas`, `Oswald`, `PatrickHand`, `PixelifySans`, `PlayfairDisplay`, `RacingSansOne`, `Ringbearer`, `Roboto`, `RobotoCondensed`, `RobotoMono` and `SourceSans3` family:
+The font is registered by the package and can be used with the `Aniron`, `BebasNeue`, `ChronoType`, `CinzelDecorative`, `Creepster`, `GabrWFF`, `HarryP`, `InstrumentSerif`, `MountainsOfChristmas`, `NotoSans`, `Oswald`, `PatrickHand`, `PixelifySans`, `PlayfairDisplay`, `RacingSansOne`, `Ringbearer`, `Roboto`, `RobotoCondensed`, `RobotoMono`, `SourceSans3` and `TimesTelex` family:
 
 ```dart
 Text(
