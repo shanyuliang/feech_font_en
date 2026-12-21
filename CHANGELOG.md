@@ -9,3 +9,7 @@
 ## 1.2.0
 
 * Add more fonts.
+
+## 1.4.0
+
+* Update readme file

@@ -26,6 +26,15 @@ Text(
 )
 ```
 
+```dart
+Text(
+  'Hello, World!',
+  style: const TextStyle(
+    fontFamily: 'packages/feech_font_en/Oswald',
+  ),
+)
+```
+
 ## Additional information
 
 Contact me via shanyuliang@gmail.com
