@@ -59,7 +59,7 @@ flutter:
           weight: 400
         - asset: assets/fonts/MountainsOfChristmas-Bold.ttf
           weight: 700
-    - family: NotoSans
+    - family: NotoSans # Best for PinYin
       fonts:
         - asset: assets/fonts/NotoSans-VariableFont.ttf
     - family: Oswald
@@ -68,14 +68,6 @@ flutter:
     - family: PatrickHand
       fonts:
         - asset: assets/fonts/PatrickHand-Regular.ttf
-    - family: PixelifySans
-      fonts:
-        - asset: assets/fonts/PixelifySans-Variable.ttf
-    - family: PlayfairDisplay
-      fonts:
-        - asset: assets/fonts/PlayfairDisplay-Variable.ttf
-        - asset: assets/fonts/PlayfairDisplay-VariableItalic.ttf
-          style: italic
     - family: RacingSansOne
       fonts:
         - asset: assets/fonts/RacingSansOne-Regular.ttf
@@ -102,6 +94,6 @@ flutter:
         - asset: assets/fonts/SourceSans3-VariableFont_wght.ttf
         - asset: assets/fonts/SourceSans3-Italic-VariableFont_wght.ttf
           style: italic
-    - family: TimesTelex
+    - family: TimesTelex # Only for PinYin
       fonts:
         - asset: assets/fonts/TH-Times_telex.ttf
