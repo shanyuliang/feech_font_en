@@ -14,15 +14,13 @@ dart run build_runner build
 
 ## Example usage
 
-Run the font showcase with `cd example && flutter run`. Enter sample text to preview it in each family.
-
-The font is registered by the package and can be used with the `Aniron`, `BebasNeue`, `ChronoType`, `CinzelDecorative`, `Creepster`, `GabrWFF`, `HarryP`, `InstrumentSerif`, `MountainsOfChristmas`, `NotoSans`, `Oswald`, `PatrickHand`, `PixelifySans`, `PlayfairDisplay`, `RacingSansOne`, `Ringbearer`, `Roboto`, `RobotoCondensed`, `RobotoMono`, `SourceSans3` and `TimesTelex` family:
+The font is registered by the package and can be used with the `Aniron`, `BebasNeue`, `ChronoType`, `CinzelDecorative`, `Creepster`, `GabrWFF`, `HarryP`, `InstrumentSerif`, `MountainsOfChristmas`, `NotoSans`, `Oswald`, `PatrickHand`, `RacingSansOne`, `Ringbearer`, `Roboto`, `RobotoCondensed`, `RobotoMono`, `SourceSans3` and `TimesTelex` family:
 
 ```dart
 Text(
   'Hello, World!',
   style: const TextStyle(
-    fontFamily: 'RacingSansOne',
+    fontFamily: 'Oswald',
     package: 'feech_font_en',
   ),
 )

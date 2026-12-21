@@ -29,7 +29,7 @@ const _muted = Color(0xFF68736B);
 const _paper = Color(0xFFF6F3EB);
 const _green = Color(0xFF315C48);
 const _defaultSample =
-    'The quick brown fox jumps over the lazy dog. THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG. 0123456789\n\nlǖ lǘ lǚ lǜ xuān zhōu xiè tiǎo lóu jiàn bié jiào shū shū yún';
+    'The quick brown fox jumps over the lazy dog.\nTHE QUICK BROWN FOX JUMPS OVER THE LAZY DOG.\n0123456789\nā á ǎ à ō ó ǒ ò ē é ě è ī í ǐ ì ū ú ǔ ù ǖ ǘ ǚ ǜ';
 
 class FontShowcaseApp extends StatelessWidget {
   const FontShowcaseApp({super.key});
